@@ -6,18 +6,18 @@ gli aggiornamenti firmware. Il codice sorgente resta nel repository privato
 
 ## Ultima versione
 
-- Versione firmware: `v3.71`
+- Versione firmware: `v3.72`
 - Manifest: `releases/latest.json`
-- Firmware OTA: `releases/v3.71/firmware-jc3248w535c-v3.71.bin`
-- Immagine USB completa: `releases/v3.71/firmware-jc3248w535c-v3.71-merged.bin`
+- Firmware OTA: `releases/v3.72/firmware-jc3248w535c-v3.72.bin`
+- Immagine USB completa: `releases/v3.72/firmware-jc3248w535c-v3.72-merged.bin`
 - Database rigging: `rev74`, 359 kit e 13.455 manovre.
 - Immagini vascelli OTA: `rev71`, 225 sfondi, Diana britannica e spagnola distinte.
 - [Novita' database rev74](releases/rigging-rev74/README.md), [ZIP dati](releases/rigging-rev74/Smart-Ropewalk-Rigging-rev74.zip) e [changelog database](CHANGELOG_DATABASE_RIGGING.md).
 - Manuali PDF: IT/EN/ES aggiornati automaticamente in `/manuale/` durante l'OTA firmware se piu' recenti o mancanti.
 - Simulatore Web: aprire nel browser `http://` seguito dall'IP della macchina, sulla stessa rete locale. Non serve scaricare file.
-- [ZIP opzionale per PC v3.71](releases/v3.71/Smart-Ropewalk-Web-Display-v3.71.zip), con istruzioni IT/EN/ES. Estrarre tutto e aprire `index.html`.
+- [ZIP opzionale per PC v3.72](releases/v3.72/Smart-Ropewalk-Web-Display-v3.72.zip), con istruzioni IT/EN/ES. Estrarre tutto e aprire `index.html`.
 - [Manuale italiano](releases/v3.71/Smart-Ropewalk-Manual-Italian.pdf), [English manual](releases/v3.71/Smart-Ropewalk-Manual-English.pdf), [Manual en espanol](releases/v3.71/Smart-Ropewalk-Manual-Spanish.pdf).
-- Note firmware: [v3.71](releases/v3.71/README.md). Timer sostituisce il ratio T/A target: tempo di moto AUTO, pause escluse, ripresa con START/AUTO e azzeramento con RESET. Manuali e schermate aggiornati; formule, motori e database invariati.
+- Note firmware: [v3.72](releases/v3.72/README.md). Ripristino dell'ultima ricetta al riavvio, inclusi target e RPM; Timer e contatori ripartono da zero, motori fermi. Preset, manuali, formule, motori e database invariati.
 
 Verificato con Edge su Windows e WebKit con profili iPad. iPadOS 15 o successivo
 e' il requisito obiettivo: non e' stata effettuata una prova su iPad fisico.

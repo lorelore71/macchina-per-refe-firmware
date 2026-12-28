@@ -1,10 +1,10 @@
 {
-  "tag": "v3.71",
-  "version": "3.71",
-  "date": "2026-11-30",
-  "firmware": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.71/firmware-jc3248w535c-v3.71.bin",
-  "merged": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.71/firmware-jc3248w535c-v3.71-merged.bin",
-  "sha256": "b64d2d7ee80f7dc182e5b31ce74c60ce8877e912f55079ad3a5c69b1a9e67a14",
+  "tag": "v3.72",
+  "version": "3.72",
+  "date": "2026-12-28",
+  "firmware": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.72/firmware-jc3248w535c-v3.72.bin",
+  "merged": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.72/firmware-jc3248w535c-v3.72-merged.bin",
+  "sha256": "aca4d826a764f1a0418165719759889788ef77bb145e276f12c13f70b65cf10b",
   "manual_it_url": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.71/Smart-Ropewalk-Manual-Italian.pdf",
   "manual_it_sha256": "eeeabdfb356bd8298bad6164518141bc2b8940ec457c9714d9755491e64caf01",
   "manual_en_url": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.71/Smart-Ropewalk-Manual-English.pdf",
@@ -25,8 +25,8 @@
   "ship_images_version": "rev71",
   "ship_images_manifest_url": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/rigging-rev72/ship_images_rev71.csv",
   "ship_images_manifest_sha256": "a3b702ca06da006a2c89c9aef07b423f573dcafba2ad28e94a26979c4da96219",
-  "notes": "Database rev74: precisate in IT/EN/ES 33 descrizioni di bozze e cime delle boe delle ancore. Diametri, catalogo, gomene LH, firmware 3.71 e immagini rev71 invariati.",
+  "notes": "Firmware 3.72: ripristino dell'ultima ricetta al riavvio, inclusi target torsioni, avvolgimenti e RPM. Timer e contatori ripartono da zero, motori fermi. Preset e manuali preservati. Database rev74 e immagini rev71 invariati.",
   "manuals_date": "2026-11-30T18:13:51+00:00",
-  "web_simulator_url": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.71/Smart-Ropewalk-Web-Display-v3.71.zip",
-  "web_simulator_sha256": "b2cc9001591359533bf29f4db412fd1e1f292ef3921b9ffa22b3dc47dbbcd5f8"
+  "web_simulator_url": "https://raw.githubusercontent.com/lorelore71/macchina-per-refe-firmware/main/releases/v3.72/Smart-Ropewalk-Web-Display-v3.72.zip",
+  "web_simulator_sha256": "b8779ff77c46ea6a771f943e113dbfbaad0c3c47db27fcc7ecc1fabe05632b1e"
 }
