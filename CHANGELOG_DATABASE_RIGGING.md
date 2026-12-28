@@ -1,5 +1,14 @@
 # Changelog database rigging
 
+## rev74 - Descrizioni delle bozze - 2026-12-28
+
+- Corrette 33 voci IT/EN/ES rimaste prive della specifica bozza o cima
+  della boa: 26 nelle classi da 110-100 a 16-14 cannoni, tre nel brigantino,
+  due nel cutter e due nello sloop. Verifica sulle scansioni Steel.
+- Distinte le bozze delle ancore di corrente/ancorotti dalle gomene vere.
+- 359 kit, 13.455 voci. Diametri, formule, identificativi CSV, gomene LH,
+  firmware 3.71 e immagini rev71 invariati. Aggiornamento con AGG. DATI.
+
 ## rev73 - Gomene delle ancore - 2026-12-28
 
 - 359 kit e 13.455 voci: aggiunte 34 gomene, principale (Bower) e di
