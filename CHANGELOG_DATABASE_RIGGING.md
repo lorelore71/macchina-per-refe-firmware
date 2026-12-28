@@ -1,5 +1,21 @@
 # Changelog database rigging
 
+## rev73 - Gomene delle ancore - 2026-12-28
+
+- 359 kit e 13.455 voci: aggiunte 34 gomene, principale (Bower) e di
+  corrente (Stream), nelle 17 classi Steel. Verso finale LH.
+- Fonte: Steel 1794, A Cordage Table; circonferenze in pollici convertite
+  in diametri con formula circonferenza * 25,4 / PI().
+- Classe 74: scelti 22 pollici per Bower e 12,5 per Stream.
+- Classe condivisa 50-44: adottati i valori del 44 (17,5 e 10 pollici).
+  Classe 22-20: valori del 20. Classe 16-14, brigantino, cutter e ketch:
+  riferimento Sloops (13,5 e 8 pollici), esplicitamente marcato come stima
+  per analogia, non come dato originale specifico.
+- Corrette 84 descrizioni relative alle ancore: barbette e cime delle boe
+  non sono le gomene principali. Numeri e formule preesistenti preservati.
+- Nessuna modifica al catalogo kit, immagini rev71, normalizzazione,
+  firmware 3.71, motori o licenze. Aggiornamento con AGG. DATI.
+
 ## rev72 - Catalogo kit e sfondi - 2026-11-01
 
 - Pubblicati database rev72 e immagini rev71 per firmware 3.70 invariato.
